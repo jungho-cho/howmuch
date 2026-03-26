@@ -1,7 +1,0 @@
-{
-  "tool_name": "Bash",
-  "tool_input_preview": "{\"command\":\"flutter analyze 2>&1\",\"timeout\":120000,\"description\":\"Run flutter analyze to check for errors\"}",
-  "error": "Exit code 1\nAnalyzing realprice...                                          \n\n  error • The name 'Size' isn't a class • lib/features/search/application/ocr_service.dart:15:23 • creation_with_non_type\nwarning • Unused import: '../data/models/ocr_result.dart' • lib/features/search/application/search_notifier.dart:4:8 • unused_import\nwarning • Unused import: 'dart:typed_data' • lib/features/search/presentation/screens/home_screen.dart:1:8 • unused_import\n  error • Target of URI doesn't exist: '../....",
-  "timestamp": "2026-03-26T11:24:38.604Z",
-  "retry_count": 1
-}

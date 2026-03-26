@@ -43,3 +43,4 @@ functions/.runtimeconfig.json
 
 # Coverage
 coverage/
+.omc/
